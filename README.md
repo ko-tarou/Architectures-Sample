@@ -1,24 +1,3 @@
-# Architecture-Sample
-About Architecture Explanation
-
-### Software Architecture
-- MVC
-- MVVM
-- MVP
-- MVI
-- StateMachine
-- Multi Activity
-- Fragment
-- CreanArchitecture
-- Bloc
-- Flux
-  - redux
-  - TCA
-
-### Other
-- TDD
-- BDD
-
 ## MVC ブランチ
 
 このブランチでは、MVC（Model-View-Controller）アーキテクチャパターンを使用してタスク管理アプリを実装しています。
